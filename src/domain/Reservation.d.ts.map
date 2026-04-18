@@ -1,1 +1,0 @@
-{"version":3,"file":"Reservation.d.ts","sourceRoot":"","sources":["Reservation.ts"],"names":[],"mappings":"AAAA,qBAAa,WAAW;aAEJ,EAAE,EAAE,MAAM;aACV,WAAW,EAAE,MAAM;aACnB,YAAY,EAAE,MAAM;aACpB,QAAQ,EAAE,IAAI;gBAHd,EAAE,EAAE,MAAM,EACV,WAAW,EAAE,MAAM,EACnB,YAAY,EAAE,MAAM,EACpB,QAAQ,EAAE,IAAI;IAKhC,OAAO,CAAC,QAAQ;CAMjB"}
